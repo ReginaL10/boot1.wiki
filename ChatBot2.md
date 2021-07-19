@@ -84,5 +84,13 @@ async function sendMessage(chatId, message) {
 // exportando a função sendMessage
 module.exports.sendMessage = sendMessage
 
-<h1></h1>
+<h1>youtube.js</h1>
+
+youtube.js> youtube.serch("Exercicios para biceps")callback
+const YouTube=required("youtube-node");
+const config= required("./yt=conf");
+
+
+
+
 
